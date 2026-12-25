@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zeynep Berfin Satıoğlu | Personal Website</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><img src="images/logo.png" alt="Zeynep Berfin logo">Zeynep Berfin</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme-button" type="button">Light theme</button>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <p id="greeting">Hello,</p>
+      <h1>Zeynep Berfin Satıoğlu</h1>
+      <p>I study Management Information Systems and Computer Engineering at Kadir Has University in Istanbul.</p>
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I studied cyber security at Teknopark İstanbul vocational high school and later attended Özkent Akbilek Science High School. Now I build small web projects and design in Figma.</p>
+      <button id="more-button" type="button" aria-expanded="false" aria-controls="more-info">Show certificates</button>
+      <ul id="more-info" class="hidden">
+        <li>Introduction to Quantum Mechanics (also worked as an assistant)</li>
+        <li>Google Tools Educator Training</li>
+        <li>Cybersecurity Essentials</li>
+        <li>International Cyber Summer School</li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul>
+        <li>Kadir Has University — Computer Engineering (2026–2030)</li>
+        <li>Kadir Has University — Management Information Systems (2025–2029)</li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="tags">
+        <li>Internet of Things</li>
+        <li>Cyber security</li>
+        <li>Augmented mechanics</li>
+        <li>HTML, CSS, JavaScript</li>
+        <li>English (professional working)</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="filters">
+        <button type="button" class="filter is-active" data-filter="all">All</button>
+        <button type="button" class="filter" data-filter="web">Web apps</button>
+        <button type="button" class="filter" data-filter="design">Design</button>
+      </div>
+      <p id="project-count" aria-live="polite"></p>
+      <div class="cards">
+        <a class="card" data-category="web" href="https://zeynep-berfin.github.io/qrgenerator/"><img src="images/qrcode.png" alt="QR code icon"><h3>QR Generator</h3></a>
+        <a class="card" data-category="web" href="https://zeynep-berfin.github.io/havadurumu"><img src="images/havadurumu.png" alt="Weather icon"><h3>Weather</h3></a>
+        <a class="card" data-category="web" href="https://zeynep-berfin.github.io/todolist"><img src="images/todolist.png" alt="To-do list icon"><h3>To-Do List</h3></a>
+        <a class="card" data-category="web" href="https://zeynep-berfin.github.io/hesapmakinesi"><img src="images/hesapmakinesi.png" alt="Calculator icon"><h3>Calculator</h3></a>
+        <a class="card" data-category="design" href="https://www.figma.com/@zeynepberfin"><img src="images/figma.png" alt="Figma logo"><h3>My Figma profile</h3></a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Find me on <a href="https://github.com/zeynep-berfin">GitHub</a> or <a href="https://www.linkedin.com/in/zeynep-berfinsatıoğlu-00368a225">LinkedIn</a>.</p>
+      <p>This demonstration checks your input but does not send messages.</p>
+      <form id="contact-form" novalidate>
+        <label for="name">Your name</label>
+        <input id="name" type="text">
+        <label for="email">Your email</label>
+        <input id="email" type="email">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4"></textarea>
+        <button type="submit">Check message</button>
+        <p id="form-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><p>Zeynep Berfin Satıoğlu, MIS203 project</p></footer>
+</body>
+</html>
