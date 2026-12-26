@@ -25,12 +25,13 @@ a { color: #38bdf8; }
 }
 
 .brand {
-  font-family: 'Ramsina', 'Poppins', sans-serif;
   display: flex;
   align-items: center;
   gap: 10px;
   color: #f8fafc;
   text-decoration: none;
+  font-family: 'Ramsina', 'Poppins', sans-serif;
+  font-size: 2rem;
 }
 
 .brand img {
